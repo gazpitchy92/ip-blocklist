@@ -87,6 +87,7 @@ sudo apt install iptables ipset
 | MattyRoberts.io Threatlist | https://www.mattyroberts.io/api/threatlist/latest |
 | ShadowServer - Scanning Addresses | https://raw.githubusercontent.com/NoahVail/BadIPs/refs/heads/main/shadowserver.txt |
 | ShadowServer - Network Ranges | https://raw.githubusercontent.com/NoahVail/BadIPs/refs/heads/main/ShadowServer24s |
+| Q-Feeds | The latest 50k IP addresses from the community API. |
 | Shodan | DNS-resolved IP addresses from Shodan domains, including census, scanners, API and infrastructure endpoints. |
 | Censys | Static CIDR blocks: `162.142.125.0/24`, `167.94.138.0/24`, `167.94.145.0/24`, `167.94.146.0/24`, `167.248.133.0/24`, `199.45.154.0/24`, `199.45.155.0/24`, `206.168.34.0/24` |
 
