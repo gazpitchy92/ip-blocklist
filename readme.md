@@ -124,7 +124,6 @@ sudo apt install iptables ipset
 | Ubuntu | DNS-resolved Ubuntu services and domains. |
 | Arch Linux / CachyOS | DNS-resolved Arch Linux, AUR, CachyOS and Flathub services and mirrors. |
 | Claude / Anthropic | DNS-resolved Claude and Anthropic services, including associated infrastructure. |
-| Shodan / Censys / LeakIX | DNS-resolved scanner service domains. |
 | ShadowServer | DNS-resolved ShadowServer domains. |
 | BitTorrent Trackers | DNS-resolved public BitTorrent tracker domains. |
 | Lutris | Lutris-related GitHub Pages IP ranges. |
