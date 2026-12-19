@@ -1,5 +1,5 @@
-#### Blocked IP Addresses: 385775
-#### Blocked IP Ranges: 2117
+#### Blocked IP Addresses: 374227
+#### Blocked IP Ranges: 2128
 
 # IP Blocklists
 
